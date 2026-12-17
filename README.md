@@ -45,7 +45,7 @@ Full-Stack Software Engineer with **2.5+ years of experience** building web appl
 - Multi-stage bank/product approval workflows, lead tracking, SMTP email alerts, PDF comparison reports, and scheduled `APScheduler` daily summaries.
 - `OpenAI (gpt-4o)` integration for natural-language search, financial chatbot, glossary explanations, and news curation with nightly DB caching to cut repeat AI API costs, secured with JWT + 2FA, 5-role RBAC, and audit logging.
 
-### 3. [Nexa FM](https://nexafm.six30labs.com) — Facility Management Platform
+### 3. Nexa FM — Facility Management Platform
 - **Tech:** `Node.js`, `Express.js`, `MySQL (Sequelize)`, `React.js`, `Docker`
 - Built and deployed facility management workflows, CRUD/AI-assisted modules, and relational database models for multi-role operational management.
 
